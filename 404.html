@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
   <head>
+<script>(function(){var L="أبتثجحخدذرزسشصضطظعغفقكلمنهوي".split("");
+document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG"&&/manus-storage/.test(t.src||"")){t.style.visibility="hidden"}},true);
+var P=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){var a=this,src=a.currentSrc||a.src||"";var r;try{r=P.apply(a,arguments)}catch(x){r=Promise.reject(x)}
+if(/manus-storage/.test(src)&&r&&r.catch){return r.catch(function(){var m=/letter-(\d+)/.exec(src);if(m&&L[+m[1]]&&window.speechSynthesis){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(L[+m[1]]);u.lang="ar";u.rate=.8;speechSynthesis.speak(u)}catch(e){}}})}
+return r}})();</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
     <meta name="theme-color" content="#165a5a" />
@@ -11,6 +16,5 @@
   </head>
   <body>
     <div id="root"></div>
-    <script defer src="%VITE_ANALYTICS_ENDPOINT%/umami" data-website-id="%VITE_ANALYTICS_WEBSITE_ID%"></script>
   </body>
 </html>
